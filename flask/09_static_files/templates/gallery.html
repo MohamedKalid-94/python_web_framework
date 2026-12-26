@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>{{ title }}</h1>
+
+        <p>Static image demonstration.</p>
+
+        <img
+            src="{{ url_for('static', filename='images/logo.png') }}"
+            alt="ITJobRadar Logo"
+            class="logo"
+        >
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+</body>
+</html>

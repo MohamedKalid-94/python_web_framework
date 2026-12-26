@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+
+    <h1>User Profile</h1>
+
+    <p>Name: {{ username }}</p>
+
+    <p>Role: {{ role }}</p>
+
+    <p>Experience: {{ experience }} years</p>
+
+    <h2>Skills</h2>
+
+    <ul>
+        {% for skill in skills %}
+            <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <h1>Welcome {{ data.username }}</h1>
+
+    <h2>Job Dashboard</h2>
+
+    <p>Total Jobs: {{ data.total_jobs }}</p>
+
+    <p>Applied Jobs: {{ data.applied_jobs }}</p>
+
+    <p>Interviews: {{ data.interviews }}</p>
+
+    {% if data.is_active %}
+        <p>Account Status: Active</p>
+    {% else %}
+        <p>Account Status: Inactive</p>
+    {% endif %}
+
+</body>
+</html>

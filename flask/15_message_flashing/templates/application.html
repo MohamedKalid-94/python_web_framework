@@ -1,0 +1,40 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Job Application</h2>
+
+<form method="POST">
+
+    <label>Select Job Role</label>
+
+    <select name="job_role" required>
+
+        <option value="">Choose a role</option>
+
+        <option value="Python Developer">
+            Python Developer
+        </option>
+
+        <option value="Django Developer">
+            Django Developer
+        </option>
+
+        <option value="Backend Developer">
+            Backend Developer
+        </option>
+
+        <option value="Data Analyst">
+            Data Analyst
+        </option>
+
+    </select>
+
+    <button type="submit">
+        Submit Application
+    </button>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,73 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Job Application Form</h2>
+
+<p>Enter your details below.</p>
+
+{% if error %}
+    <div class="error">
+        {{ error }}
+    </div>
+{% endif %}
+
+<form action="{{ url_for('submit_application') }}" method="POST">
+
+    <label>Full Name</label>
+    <input
+        type="text"
+        name="name"
+        placeholder="Enter your name"
+        required
+    >
+
+    <label>Email Address</label>
+    <input
+        type="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+    >
+
+    <label>Phone Number</label>
+    <input
+        type="tel"
+        name="phone"
+        placeholder="Enter your phone number"
+        required
+    >
+
+    <label>Job Role</label>
+    <select name="job_role" required>
+        <option value="">Select a role</option>
+        <option value="Python Developer">Python Developer</option>
+        <option value="Django Developer">Django Developer</option>
+        <option value="Flask Developer">Flask Developer</option>
+        <option value="Backend Developer">Backend Developer</option>
+        <option value="Data Analyst">Data Analyst</option>
+    </select>
+
+    <label>Experience</label>
+    <select name="experience" required>
+        <option value="">Select experience</option>
+        <option value="Fresher">Fresher</option>
+        <option value="1-2 Years">1-2 Years</option>
+        <option value="3-5 Years">3-5 Years</option>
+        <option value="5+ Years">5+ Years</option>
+    </select>
+
+    <label>Technical Skills</label>
+    <textarea
+        name="skills"
+        rows="4"
+        placeholder="Python, Flask, Django, SQL..."
+        required
+    ></textarea>
+
+    <button type="submit">Submit Application</button>
+
+</form>
+
+{% endblock %}

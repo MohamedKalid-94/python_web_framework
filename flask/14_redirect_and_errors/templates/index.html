@@ -1,0 +1,36 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Welcome to ITJobRadar</h2>
+
+<p>Explore the latest opportunities.</p>
+
+<a href="{{ url_for('login') }}">Login</a>
+
+<h3>Available Jobs</h3>
+
+{% for job_id, job in jobs.items() %}
+
+    <div>
+        <h3>{{ job.title }}</h3>
+
+        <p>{{ job.company }} - {{ job.location }}</p>
+
+        <a href="{{ url_for('job_details', job_id=job_id) }}">
+            View Job
+        </a>
+    </div>
+
+    <hr>
+
+{% endfor %}
+
+<h3>Feedback</h3>
+
+<a href="{{ url_for('submit_feedback') }}">
+    Submit Feedback
+</a>
+
+{% endblock %}

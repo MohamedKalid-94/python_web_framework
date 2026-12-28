@@ -36,9 +36,7 @@ def home():
 # -------------------------------------------------------
 @app.route("/set-cookie")
 def set_cookie():
-    response = make_response(
-        "Username and location cookies created!"
-    )
+    response = make_response("Username and location cookies created!")
     response.set_cookie("username","Kalid",max_age=3600)
     response.set_cookie("location","Chennai",max_age=3600)
     return response
@@ -75,11 +73,7 @@ def all_cookies():
 @app.route("/cookie-options")
 def cookie_options():
     response = make_response("Cookie with security options created!")
-    response.set_cookie(
-        "preference",
-        "Python",
-        max_age=3600,
-        httponly=True,
+    response.set_cookie("preference","Python",max_age=3600,httponly=True,
         secure=False,  # Local HTTP practice only
         samesite="Lax"
     )
@@ -90,9 +84,7 @@ def cookie_options():
 # -------------------------------------------------------
 @app.route("/delete-cookie")
 def delete_cookie():
-    response = make_response(
-        "Username, location and preference cookies deleted!"
-    )
+    response = make_response("Username, location and preference cookies deleted!")
     response.delete_cookie("username")
     response.delete_cookie("location")
     response.delete_cookie("preference")
@@ -106,5 +98,4 @@ if __name__ == "__main__":
     print("ITJobRadar - Flask Cookie Practice")
     print("=" * 55)
     print("Open: http://127.0.0.1:5001/")
-
     app.run(host="127.0.0.1",port=5001,debug=True)

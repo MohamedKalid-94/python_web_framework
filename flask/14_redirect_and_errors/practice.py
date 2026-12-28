@@ -47,12 +47,8 @@ def login():
     if request.method == "POST":
         username = request.form.get("username", "").strip()
         if not username:
-            return render_template(
-                "login.html",
-                error="Username is required"
-            ), 400
+            return render_template("login.html",error="Username is required"), 400
         session["username"] = username
-
         # Redirect to dashboard after login.
         return redirect(url_for("dashboard"))
     return render_template("login.html")
@@ -185,5 +181,4 @@ if __name__ == "__main__":
     print("ITJobRadar - Redirects and Error Handling")
     print("=" * 55)
     print("Open: http://127.0.0.1:5001/")
-
     app.run(host="127.0.0.1",port=5001,debug=True)

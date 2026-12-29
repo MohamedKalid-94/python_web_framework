@@ -1,39 +1,22 @@
+# Module 05: Variable Rules
 
-# Module 05 – Flask Variable Rules
+Capture parts of a URL and pass them to a function.
 
-## Objective
-Understand how to capture dynamic values from URLs
-and use them inside Flask route functions.
+## Run
 
-## Topics
-1. What are variable rules?
-2. Dynamic URL parameters
-3. String converters
-4. Integer converters
-5. Float converters
-6. Path converters
-7. Multiple URL parameters
-8. Passing URL values to functions
-9. Type conversion
-10. Invalid URL values
+```bash
+cd 05_variable_rules
+python app.py
+```
 
-## Prerequisites
-- Python basics
-- Flask application creation
-- Flask routing
+## Expected output
 
-## Run the application
-
-    python practice.py
-
-Open these URLs:
-
-- http://127.0.0.1:5001/
-- http://127.0.0.1:5001/user/Kalid
-- http://127.0.0.1:5001/student/101
-- http://127.0.0.1:5001/price/499.50
-- http://127.0.0.1:5001/files/docs/python/notes
-
-## Expected outcome
-You should understand how to create dynamic URLs
-using Flask variable rules and converters.
+| URL | Result |
+|---|---|
+| `/user/kalid` | Hello, kalid! |
+| `/post/10` | Post number 10 |
+| `/post/abc` | 404 Not Found |
+| `/price/99.5` | Price: 99.50 |
+| `/price/99` | 404 Not Found |
+| `/files/docs/a.txt` | File: docs/a.txt |
+| `/order/123e4567-e89b-12d3-a456-426614174000` | Order: the same ID |

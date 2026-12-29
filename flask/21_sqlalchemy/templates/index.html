@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Students</title>
+</head>
+<body>
+    <h1>Students</h1>
+
+    <form action="{{ url_for('add_student') }}" method="post">
+        <input name="name" placeholder="Name" maxlength="50" required>
+        <input name="course" placeholder="Course" maxlength="50" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <ul>
+        {% for student in students %}
+        <li>
+            {{ student.name }} - {{ student.course }}
+            ({{ "Completed" if student.completed else "In progress" }})
+
+            <form action="{{ url_for('toggle_student', student_id=student.id) }}"
+                  method="post" style="display: inline">
+                <button type="submit">Toggle</button>
+            </form>
+            <form action="{{ url_for('delete_student', student_id=student.id) }}"
+                  method="post" style="display: inline">
+                <button type="submit">Delete</button>
+            </form>
+        </li>
+        {% else %}
+        <li>No students yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

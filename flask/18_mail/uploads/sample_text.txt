@@ -1,0 +1,11 @@
+================================================
+ITJobRadar - Flask Mail
+================================================
+
+This is a sample attachment.
+
+Module: 18 - Flask Mail
+
+Project: ITJobRadar Candidate Portal
+
+Discover. Apply. Grow.

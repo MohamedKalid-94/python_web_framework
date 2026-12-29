@@ -1,0 +1,9 @@
+New Contact Enquiry
+
+Name: {{ name }}
+
+Email: {{ email }}
+
+Message:
+
+{{ message }}

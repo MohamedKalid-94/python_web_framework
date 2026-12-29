@@ -1,0 +1,14 @@
+Application Received!
+
+Hello {{ application.name }},
+
+Your job application has been received successfully.
+
+Application ID: {{ application.application_id }}
+Email: {{ application.email }}
+Job Role: {{ application.job_role }}
+
+Thank you for applying through ITJobRadar.
+
+Best regards,
+Recruitment Team

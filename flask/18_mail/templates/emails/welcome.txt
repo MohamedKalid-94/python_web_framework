@@ -1,0 +1,8 @@
+Welcome to ITJobRadar, {{ username }}!
+
+Thank you for joining ITJobRadar.
+
+Discover exciting job opportunities and grow your career.
+
+Best regards,
+ITJobRadar Team

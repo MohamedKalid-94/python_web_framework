@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ITJobRadar - Flask Mail</title>
+</head>
+<body>
+
+    <h1>ITJobRadar</h1>
+    <h2>Flask Mail Demonstration</h2>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <p><strong>{{ category }}:</strong> {{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <ul>
+        <li><a href="{{ url_for('send_welcome') }}">Send Welcome Email</a></li>
+        <li><a href="{{ url_for('send_application') }}">Send Application Email</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact Form</a></li>
+        <li><a href="{{ url_for('send_bulk_email') }}">Send Bulk Email</a></li>
+        <li><a href="{{ url_for('send_attachment') }}">Send Attachment</a></li>
+        <li><a href="{{ url_for('test_email') }}">Test Email</a></li>
+    </ul>
+
+</body>
+</html>

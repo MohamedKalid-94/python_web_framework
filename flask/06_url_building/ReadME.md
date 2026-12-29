@@ -1,39 +1,26 @@
+# Module 06: URL Building
 
-# Module 06 – Flask URL Building
+Generate URLs from function names using `url_for()`.
 
-## Objective
-Understand how Flask generates URLs dynamically using
-the url_for() function.
+## Run
 
-## Topics
-1. What is URL building?
-2. What is url_for()?
-3. Generating URLs using endpoint names
-4. Default endpoint names
-5. Custom endpoint names
-6. Passing dynamic URL parameters
-7. Passing query parameters
-8. Redirecting using url_for()
-9. URL generation inside templates
-10. Advantages of dynamic URL building
+```bash
+cd 06_url_building
+python app.py
+```
 
-## Prerequisites
-- Python basics
-- Flask application creation
-- Flask routing
-- Flask variable rules
+## Expected terminal output
 
-## Run the application
+```text
+/
+/user/Mohamed%20Kalid
+/admin?page=2
+http://localhost/admin
+```
 
-    python practice.py
+## In the browser
 
-Open:
-
-- http://127.0.0.1:5001/
-- http://127.0.0.1:5001/links
-- http://127.0.0.1:5001/user/Kalid
-- http://127.0.0.1:5001/search?q=python
-
-## Expected outcome
-You should understand how to generate URLs dynamically
-using Flask's url_for() function.
+| URL | Result |
+|---|---|
+| `/login/admin` | Redirects to `/admin` |
+| `/login/kalid` | Redirects to `/user/kalid` |

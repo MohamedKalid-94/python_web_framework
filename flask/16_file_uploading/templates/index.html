@@ -1,10 +1,23 @@
-{% extends "base.html" %}
-{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>File Upload</title>
+</head>
+<body>
+    <h1>Upload a File</h1>
+    <p>{{ message }}</p>
 
-<h2>Resume Upload Portal</h2>
-<p>Upload your resume to apply for IT opportunities.</p>
-<a href="{{ url_for('upload_form') }}">
-    <button type="button">Upload Resume</button>
-</a>
+    <form action="{{ url_for('upload') }}" method="post"
+          enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <button type="submit">Upload</button>
+    </form>
 
-{% endblock %}
+    <ul>
+        {% for name in files %}
+        <li><a href="{{ url_for('download', name=name) }}">{{ name }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

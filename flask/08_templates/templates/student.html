@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}{{ name | title }}{% endblock %}
+
+{% block content %}
+<h1>{{ name | title }}</h1>
+
+{% if marks %}
+<table border="1">
+    <tr><th>Subject</th><th>Score</th><th>Result</th></tr>
+    {% for subject, score in marks.items() %}
+    <tr>
+        <td>{{ subject }}</td>
+        <td>{{ score }}</td>
+        <td>{{ "Pass" if score >= 40 else "Fail" }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<p>Average: {{ "%.1f" | format(average) }}</p>
+{% else %}
+<p>Student not found.</p>
+{% endif %}
+{% endblock %}

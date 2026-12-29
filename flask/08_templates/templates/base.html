@@ -1,34 +1,11 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>{% block title %}ITJobRadar{% endblock %}</title>
+    <meta charset="UTF-8">
+    <title>{% block title %}School{% endblock %}</title>
 </head>
 <body>
-
-    <header>
-        <h1>ITJobRadar</h1>
-        <nav>
-            <a href="/">Home</a> |
-            <a href="/about">About</a> |
-            <a href="/profile">Profile</a> |
-            <a href="/users">Users</a> |
-            <a href="/dashboard">Dashboard</a>
-        </nav>
-    </header>
-
-    <hr>
-
-    <main>
-        {% block content %}
-        {% endblock %}
-    </main>
-
-    <hr>
-
-    <footer>
-        <p>Discover. Apply. Grow.</p>
-    </footer>
-
+    <nav><a href="{{ url_for('home') }}">Home</a></nav>
+    {% block content %}{% endblock %}
 </body>
 </html>

@@ -1,16 +1,14 @@
+{% extends "base.html" %}
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>{{ title }}</title>
-</head>
-<body>
+{% block title %}Students{% endblock %}
 
-    <h1>Welcome to {{ title }}</h1>
-
-    <p>{{ message }}</p>
-
-    <a href="/about">About</a>
-
-</body>
-</html>
+{% block content %}
+<h1>Students</h1>
+<ul>
+    {% for name in names %}
+    <li>
+        <a href="{{ url_for('student', name=name) }}">{{ name | title }}</a>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock %}

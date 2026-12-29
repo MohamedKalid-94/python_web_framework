@@ -1,46 +1,20 @@
+# Module 14: Redirect and Errors
 
-# Module 14: Flask Redirects and Error Handling
+Move users between pages and handle failures cleanly.
 
-## Objective
+## Run
 
-Learn how to redirect users between Flask routes and handle application errors using custom error pages and error handlers.
-
-## Topics Covered
-
-- Introduction to redirects
-- `redirect()`
-- `url_for()`
-- HTTP redirect status codes
-- `abort()`
-- HTTP error codes
-- Custom 404 error page
-- Custom 500 error page
-- `@app.errorhandler()`
-- Try-except error handling
-
-## Requirements
-
-- Python installed
-- Flask installed
-- Virtual environment activated
-- Basic knowledge of Flask routes, templates, and sessions
-
-## Installation
-
-```powershell
-pip install flask
+```bash
+cd 14_redirect_and_errors
+python app.py
 ```
 
-## Run the application
+## Expected output
 
-```powershell
-python practice.py
-```
-
-Open:
-
-http://127.0.0.1:5001/
-
-## Expected Learning Outcome
-
-You should be able to redirect users to appropriate routes, return meaningful HTTP status codes, and create custom error pages.
+| URL | Result |
+|---|---|
+| `/old-home` | Redirects to `/` |
+| `/user/1` | User: Asha |
+| `/user/9` | 404, User not found |
+| `/admin` | 403, Admins only |
+| `/crash` | 500 page, traceback in the terminal |

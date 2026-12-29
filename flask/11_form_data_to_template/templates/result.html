@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Registration Details</h1>
+    <table border="1">
+        <tr><th>Name</th><td>{{ name }}</td></tr>
+        <tr><th>Course</th><td>{{ course }}</td></tr>
+        <tr><th>Skills</th><td>{{ skills | join(", ") or "None" }}</td></tr>
+    </table>
+    <a href="{{ url_for('show_form') }}">Back</a>
+</body>
+</html>

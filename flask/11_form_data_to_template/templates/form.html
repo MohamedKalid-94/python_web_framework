@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+</head>
+<body>
+    <h1>Register</h1>
+
+    {% if error %}
+    <p style="color: red">{{ error }}</p>
+    {% endif %}
+
+    <form action="{{ url_for('show_result') }}" method="post">
+        <p><label>Name: <input type="text" name="name" required></label></p>
+        <p>
+            <label>Course:
+                <select name="course">
+                    <option>Flask</option>
+                    <option>Django</option>
+                    <option>FastAPI</option>
+                </select>
+            </label>
+        </p>
+        <p>
+            <label><input type="checkbox" name="skills" value="Python"> Python</label>
+            <label><input type="checkbox" name="skills" value="SQL"> SQL</label>
+        </p>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

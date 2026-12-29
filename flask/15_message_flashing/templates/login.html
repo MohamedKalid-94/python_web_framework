@@ -1,26 +1,10 @@
 {% extends "base.html" %}
-{% block content %}
 
-<h2>User Login</h2>
-<form method="POST">
-    <label>Username</label>
-    <input
-        type="text"
-        name="username"
-        placeholder="Enter username"
-        required
-    >
-    <label>Password</label>
-    <input
-        type="password"
-        name="password"
-        placeholder="Enter password"
-        required
-    >
+{% block content %}
+<h1>Login</h1>
+<form method="post">
+    <p><input name="username" placeholder="Username" required></p>
+    <p><input type="password" name="password" placeholder="Password" required></p>
     <button type="submit">Login</button>
 </form>
-<p>
-    New user?
-    <a href="{{ url_for('register') }}">Create Account</a>
-</p>
 {% endblock %}

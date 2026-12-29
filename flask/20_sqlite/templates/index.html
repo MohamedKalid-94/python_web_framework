@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Candidate Dashboard</h2>
+<h3>Total Candidates: {{ total_candidates }}</h3>
+<p>Manage candidate information using SQLite.</p>
+
+<p>
+    <a class="button" href="{{ url_for('add_candidate') }}">
+        Add Candidate
+    </a>
+</p>
+
+<p>
+    <a class="button" href="{{ url_for('candidates') }}">
+        View Candidates
+    </a>
+</p>
+
+<p>
+    <a href="{{ url_for('database_info') }}">
+        View Database Information
+    </a>
+</p>
+
+{% endblock %}

@@ -1,39 +1,15 @@
+# Module 09: Static Files
 
-# Module 09 – Flask Static Files
+Add styling, scripts and images to a Flask page.
 
-## Objective
-Understand how to serve static files such as CSS,
-JavaScript, images and fonts in Flask applications.
+## Run
 
-## Topics
-1. What are static files?
-2. Flask static directory
-3. CSS integration
-4. JavaScript integration
-5. Image integration
-6. url_for() with static files
-7. Static file URL generation
-8. Organizing static assets
-9. Custom static folder
-10. Static file caching basics
+```bash
+cd 09_static_files
+python app.py
+```
 
-## Prerequisites
-- Python basics
-- Flask application creation
-- Flask routing
-- Flask URL building
-- Flask templates
+## Expected output
 
-## Run the application
-
-    python practice.py
-
-Open:
-
-- http://127.0.0.1:5001/
-- http://127.0.0.1:5001/about
-- http://127.0.0.1:5001/gallery
-
-## Expected outcome
-You should understand how to connect CSS, JavaScript
-and images to Flask HTML templates.
+A centred page with a logo and blue heading. Clicking the button shows
+"JavaScript is working!".
